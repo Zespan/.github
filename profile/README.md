@@ -157,4 +157,4 @@ The SDKs are Apache-2.0. The platform is a hosted product, with private deployme
 - [Product video, 2 minutes](https://youtu.be/fJCK6MGaTrI)
 - [Security](https://zespan.com/security)
 
-Questions: [letstalk@zespan.com](mailto:letstalk@zespan.com) · [LinkedIn](https://www.linkedin.com/company/zespan) · [X](https://x.com/Zespan)
+Questions: [letstalk@zespan.com](mailto:letstalk@zespan.com) · [LinkedIn](https://www.linkedin.com/company/zespan) · [X](https://x.com/zespanai)
